@@ -1,6 +1,16 @@
 <?php
 
+use App\Http\Controllers\ContactController;
 use Illuminate\Support\Facades\Route;
+use App\Http_Controllers\AuthController;
+
+Route::middleware('auth')->group(function(){
+    Route::get('/',[AuthController::class,'index']);
+});
+Route::get('/', [ContactController::class, 'index'])->name('contact.index');
+Route::post('/confirm', [ContactController::class, 'confirm'])->name('contact.confirm');
+Route::post('/store', [ContactController::class, 'store'])->name('contact.store');
+
 
 /*
 |--------------------------------------------------------------------------
@@ -13,6 +23,3 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function () {
-    return view('welcome');
-});

@@ -1,0 +1,34 @@
+.thanks {
+    position: relative;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.thanks__message {
+    font-size: 16px;
+    color: #8b7c6d;
+    margin-bottom: 30px;
+    z-index: 2;
+}
+
+.thanks__button {
+    display: inline-block;
+    padding: 10px 30px;
+    background-color: #8b7c6d;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    z-index: 2;
+}
+
+.thanks__bg {
+    position: absolute;
+    font-size: 120px;
+    color: #f2f2f2;
+    font-family: serif;
+    z-index: 1;
+    white-space: nowrap;
+}

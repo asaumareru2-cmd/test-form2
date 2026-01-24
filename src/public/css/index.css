@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: serif;
+    background: #fff;
+    color: #6b5b52;
+}
+
+.contact {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact__logo {
+    font-size: 20px;
+    margin: 40px 0 10px;
+}
+
+.contact__title {
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.contact-form {
+    width: 800px;
+    margin: 0 auto;
+}
+
+.form-group {
+    display: flex;
+    justify-content:center;
+    align-items:flex-start;
+    margin-bottom:24px;
+}
+
+.form-label {
+    width: 220px;
+    font-size:14px;
+    padding-top: 10px;
+}
+
+.required {
+    color: #c44;
+    margin-left: 4px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 400px;
+    padding: 10px;
+    background: #f5f5f5;
+    border: none;
+    font-size: 14px;
+}
+
+.form-input--name {
+    display: flex;
+    gap: 20px;
+}
+
+.form-input--name input {
+    width: 190px;
+}
+
+.form-input--radio {
+    display: flex;
+    gap: 30px;
+    padding-top: 8px;
+}
+
+.form-input--tel {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-input--tel input {
+    width: 100px;
+    text-align: center;
+}
+
+select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3e%3cpath d='M0 0l5 6 5-6z' fill='%236b5b52'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 10px;
+}
+
+textarea {
+    resize: none;
+    height: 120px;
+}
+
+.form-error {
+    color: #c44;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.form-submit {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0 80px;
+}
+
+.form-submit button {
+    background: #6b5b52;
+    color: #fff;
+    padding: 12px 50px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+.form-group {
+    display: flex;
+    justify-content: center;
+}
+
+.form-label {
+    width: 220px;
+    text-align: left;
+    padding-top: 10px;
+}
+
+.form-group>div,
+.form-group>input,
+.form-group>textarea,
+.form-group>select {
+    width: 400px;
+}
+
+.form-error {
+    color: #e60023;
+    font-size: 14px;
+    margin-top: 6px;
+    line-height: 1.4;
+}
+
+.font-error p{
+    color:#e60023
+}
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-input--name input,
+.form-input--tel input,
+.form-group input,
+.form-group textarea,
+.form-group select {
+    margin-bottom: 4px;
+}

@@ -1,0 +1,72 @@
+.confirm {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+    text-align: center;
+    color: #6b5b52;
+}
+
+.confirm__logo {
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.confirm__title {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.confirm-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+}
+
+.confirm-table tr {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.confirm-table th {
+    width: 30%;
+    background-color: #b7a79a;
+    color: #fff;
+    text-align: left;
+    padding: 16px 20px;
+    font-weight: normal;
+    vertical-align: top;
+}
+
+.confirm-table td {
+    width: 70%;
+    background-color: #fff;
+    text-align: left;
+    padding: 16px 20px;
+    color: #6b5b52;
+    line-height: 1.6;
+}
+
+.confirm-table input[type="hidden"] {
+    display: none;
+}
+
+.confirm-buttons {
+    margin-bottom: 20px;
+}
+
+.confirm-buttons button {
+    background-color: #6b5b52;
+    color: #fff;
+    border: none;
+    padding: 12px 40px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.confirm-back {
+    display: inline-block;
+    font-size: 14px;
+    color: #6b5b52;
+    text-decoration: underline;
+    cursor: pointer;
+}

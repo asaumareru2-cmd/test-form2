@@ -1,0 +1,35 @@
+body {
+    font-family: "Hiragino Mincho Pro", serif;
+    background-color: #fafafa;
+    color: #6b5f54;
+    margin: 0;
+}
+
+.header {
+    border-bottom: 1px solid #eee;
+    padding: 20px 0;
+}
+
+.header-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.logo {
+    font-size: 24px;
+    color: #6b5f54;
+    text-decoration: none;
+}
+
+.site-title {
+    text-align: center;
+    font-size: 32px;
+    margin: 30px 0 10px;
+}
+
+.contact-title {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 40px;
+}
